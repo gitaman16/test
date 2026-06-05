@@ -6,3 +6,7 @@ new
 change in file 1
 
 changes on main rebase
+new
+making
+change in file 1
+change for rebase
